@@ -23,7 +23,7 @@ window.RIFT_STRINGS = {
     'st.error': 'خطأ: {x}',
 
     'pair.title': 'افتح البوابة',
-    'pair.lead': 'امسح الكود بكاميرا جوالك — وينفتح اتصال مباشر بين الجهازين بدون أي سيرفر.',
+    'pair.lead': 'امسح الكود بكاميرا جوالك — وينفتح اتصال مشفّر بين الجهازين، وملفاتك ما تنحفظ على أي سيرفر.',
     'pair.s1': 'امسح',
     'pair.s2': 'اتصل',
     'pair.s3': 'أرسل',
@@ -172,7 +172,7 @@ window.RIFT_STRINGS = {
     'st.error': 'Error: {x}',
 
     'pair.title': 'Open the portal',
-    'pair.lead': 'Scan the code with your phone camera — a direct link opens between both devices, no server in the middle.',
+    'pair.lead': 'Scan the code with your phone camera — an encrypted link opens between both devices, and your files are never stored on a server.',
     'pair.s1': 'Scan',
     'pair.s2': 'Connect',
     'pair.s3': 'Send',
